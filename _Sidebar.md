@@ -1,5 +1,6 @@
 **Design**  
 [Thematic Decisions](https://github.com/ubco-video-game-development-club/rpg/wiki/Thematic-Decisions)
+
 [Art Style](https://github.com/ubco-video-game-development-club/rpg/wiki/Art-Style)
 
 **Story**  
