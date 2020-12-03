@@ -1,5 +1,5 @@
 # Game Systems
-### Character Progression
+#### Character Progression
 \> [Classes](link)  
 \> [Skills](link)  
 
