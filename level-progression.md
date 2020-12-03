@@ -1,4 +1,3 @@
-# Level Progression
 Progression is a core aspect of the RPG's gameplay. Players choose a class at level 1 and gain additional abilities and subclasses as they gain levels.
 
 The following chart provides an overview of the level progression.  
