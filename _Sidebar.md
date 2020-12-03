@@ -1,6 +1,6 @@
 # Game Systems
 **Character Progression**  
-\> [Classes](link)  
+\> [Classes](https://github.com/ubco-video-game-development-club/rpg/wiki/Classes)  
 \> [Skills](link)  
 
 # Content Design
