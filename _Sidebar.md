@@ -3,8 +3,7 @@
 
 ## Game Systems
 **Character Progression**  
-\> [Classes](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
-\> [Skills](link)  
+\> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
 
 ## Content Design
 **Design**  
