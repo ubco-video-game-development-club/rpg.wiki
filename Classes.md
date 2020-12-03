@@ -9,12 +9,12 @@ Level | Rewards | Level | Rewards | Level | Rewards
 2 | Attributes | 17 | Attributes | 32 | Attributes
 3 | Attributes | 18 | Attributes | 33 | Attributes
 4 | Attributes | 19 | Attributes | 34 | Attributes
-*5* | *Ability, attributes* | *20* | *Ability, attributes* | *35* | *Ability, attributes*
+*5* | *Ability choice, attributes* | *20* | *Ability choice, attributes* | *35* | *Ability choice, attributes*
 6 | Attributes | 21 | Attributes | 36 | Attributes
 7 | Attributes | 22 | Attributes | 37 | Attributes
 8 | Attributes | 23 | Attributes | 38 | Attributes
 9 | Attributes | 24 | Attributes | 39 | Attributes
-*10* | *Ability, attributes* | *25* | *Ability, attributes* | *40* | *Ability, attributes*
+*10* | *Ability choice, attributes* | *25* | *Ability choice, attributes* | *40* | *Ability choice, attributes*
 11 | Attributes | 26 | Attributes |
 12 | Attributes | 27 | Attributes |
 13 | Attributes | 28 | Attributes |
