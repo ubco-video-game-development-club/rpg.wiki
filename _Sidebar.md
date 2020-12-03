@@ -1,11 +1,12 @@
-### [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)
+## About
+\> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)
 
-# Game Systems
+## Game Systems
 **Character Progression**  
 \> [Classes](https://github.com/ubco-video-game-development-club/rpg/wiki/Classes)  
 \> [Skills](link)  
 
-# Content Design
+## Content Design
 **Design**  
 * [Thematic Decisions](https://github.com/ubco-video-game-development-club/rpg/wiki/Thematic-Decisions)
 * [Art Style](https://github.com/ubco-video-game-development-club/rpg/wiki/Art-Style)
