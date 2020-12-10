@@ -2,8 +2,9 @@
 \> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)
 
 ## Game Systems
-\> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)
 **Documentation**
+\> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)
+
 **Character**  
 \> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
 
