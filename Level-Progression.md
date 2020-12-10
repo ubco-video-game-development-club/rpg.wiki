@@ -45,4 +45,4 @@ A rough sketch of the ability choice and class selection can be found here:
 ![Sketch of ability and class selection options](https://github.com/ubco-video-game-development-club/rpg/blob/master/Documentation/Design/Prototype%20Classtree.png)
 
 ## Classes
-At level 1, players choose their core class. This determines their choices throughout the rest of the game with regards to subclasses and abilities.
+At level 1, players choose their core class. Secondary and tertiary classes are chosen at levels 15 and 30 respectively. These choices determine the ability options at further level-ups, as well as granting major bonuses when selected.
