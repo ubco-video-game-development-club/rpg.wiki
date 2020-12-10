@@ -2,12 +2,9 @@
 \> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)
 
 ## Game Systems
-**Documentation**
-
-\> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)
-
 **Character**  
-\> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
+\> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression) 
+\> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)
 
 ## Content Design
 **Art**  
@@ -15,4 +12,4 @@
 \> [Thematic Decisions](https://github.com/ubco-video-game-development-club/rpg/wiki/Thematic-Decisions)  
 
 **Story**  
-\> [Prologue](https://github.com/ubco-video-game-development-club/rpg/wiki/Prologue)  
+\> [Prologue](https://github.com/ubco-video-game-development-club/rpg/wiki/Prologue) 
