@@ -13,6 +13,7 @@
 **Art**  
 \> [Art Style](https://github.com/ubco-video-game-development-club/rpg/wiki/Art-Style)  
 \> [Thematic Decisions](https://github.com/ubco-video-game-development-club/rpg/wiki/Thematic-Decisions)  
+\> [UI](https://github.com/ubco-video-game-development-club/rpg/wiki/UI)  
 
 **Story**  
 \> [Prologue](https://github.com/ubco-video-game-development-club/rpg/wiki/Prologue) 
