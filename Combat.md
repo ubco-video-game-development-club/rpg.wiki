@@ -6,10 +6,12 @@ Our game uses a real-time combat system using the keyboard for movement and the 
 ## Attacking
 **Weapons**  
 Available keys: left click, right click by default (rebindable)  
+
 The player's currently equipped weapons determine the effect of their primary attacks. The player can have up to 2 weapons equipped at once, which set the left and right click attack respectively. These could be classic weapons such as swords or bows, or magic items such as staves or wands which change the player's attack to a basic spell. These attacks always have very short cooldowns and are the bread-and-butter spammable actions the player takes in combat. Primary attack modifiers gained from items or skills can change the type of attack dealt by a particular weapon. Weapons can be swapped in combat (?).
 
 **Abilities**  
 Available keys: 0-3 slots depending on class; number keys [1,2,3] by default (rebindable)  
+
 Players can earn special active abilities based on their class and skill choices as they progress their character. These are often build-defining abilities that may be useful both in or out of combat, and maybe have short to long cooldowns depending on their effects. Since one of the main goals of combat in the RPG is to keep it simple and smooth, each character can only have between 0-3 active abilities at any time, with each class and skill path being more or less clicky-focused to give options to different playstyles. Abilities cannot be changed in combat, be can otherwise be re-specced along with other skill choices.
 
 ## Combat Flow
