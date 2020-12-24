@@ -5,6 +5,7 @@
 **Character**  
 \> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
 \> [Alignment](https://github.com/ubco-video-game-development-club/rpg/wiki/Alignment)  
+\> [Alignment](https://github.com/ubco-video-game-development-club/rpg/wiki/Inventory)  
 
 **Gameplay**  
 \> [Combat](https://github.com/ubco-video-game-development-club/rpg/wiki/Combat)  
