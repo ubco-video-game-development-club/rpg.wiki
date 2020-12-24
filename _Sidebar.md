@@ -10,6 +10,7 @@
 \> [Combat](https://github.com/ubco-video-game-development-club/rpg/wiki/Combat)  
 \> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)  
 \> [Items](https://github.com/ubco-video-game-development-club/rpg/wiki/Items)  
+\> [Dialogue](https://github.com/ubco-video-game-development-club/rpg/wiki/Dialogue)
 
 ## Content Design
 **Art**  
