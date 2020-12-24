@@ -6,8 +6,9 @@
 \> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
 \> [Alignment](https://github.com/ubco-video-game-development-club/rpg/wiki/Alignment)  
 
-**World**  
-\> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)
+**Gameplay**  
+\> [Combat](https://github.com/ubco-video-game-development-club/rpg/wiki/Combat)  
+\> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)  
 
 ## Content Design
 **Art**  
