@@ -1,0 +1,1 @@
+The RPG's primary focuses are on Progression and Exploration; however, this doesn't mean combat is not an important part of the game. We want the combat system to be smooth and mesh into regular gameplay such that it enhances the other aspects of the game rather than distracts from them.
