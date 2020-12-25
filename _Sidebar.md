@@ -8,7 +8,7 @@
 \> [Inventory](https://github.com/ubco-video-game-development-club/rpg/wiki/Inventory)  
 
 **Gameplay**  
-\> [Gameplay Loop](https://github.com/ubco-video-game-development-club/rpg/wiki/Game-Loop)  
+\> [Gameplay Loop](https://github.com/ubco-video-game-development-club/rpg/wiki/Gameplay-Loop)  
 \> [Combat](https://github.com/ubco-video-game-development-club/rpg/wiki/Combat)  
 \> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)  
 \> [Items](https://github.com/ubco-video-game-development-club/rpg/wiki/Items)  
