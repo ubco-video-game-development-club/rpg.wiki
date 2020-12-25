@@ -9,6 +9,6 @@ Inventory is yet to be fully fleshed out. However, we do have some strong opinio
 > This is a nice option because it allows players to organize themselves.
 * Lists With Subcategory Tabs (eg. Skyrim)
 > This is the good part of Skyrim's inventory system. It is orderly and simple to learn. I don't hate it like the weight system.
-* **Features:**
-* Search
-* Auto-Sort
+* **Potential Features:**
+  * Search
+  * Auto-Sort
