@@ -1,5 +1,5 @@
 ## About
-\> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)
+\> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)  
 
 ## Game Systems
 **Character**  
@@ -8,11 +8,11 @@
 \> [Inventory](https://github.com/ubco-video-game-development-club/rpg/wiki/Inventory)  
 
 **Gameplay**  
+\> [Gameplay Loop](https://github.com/ubco-video-game-development-club/rpg/wiki/Game-Loop)  
 \> [Combat](https://github.com/ubco-video-game-development-club/rpg/wiki/Combat)  
 \> [Quests](https://github.com/ubco-video-game-development-club/rpg/wiki/Quests)  
 \> [Items](https://github.com/ubco-video-game-development-club/rpg/wiki/Items)  
-\> [Dialogue](https://github.com/ubco-video-game-development-club/rpg/wiki/Dialogue)
-\> [Gameplay Loop](https://github.com/ubco-video-game-development-club/rpg/wiki/Game-Loop)
+\> [Dialogue](https://github.com/ubco-video-game-development-club/rpg/wiki/Dialogue)  
 
 ## Content Design
 **Art**  
@@ -21,4 +21,4 @@
 \> [UI](https://github.com/ubco-video-game-development-club/rpg/wiki/UI)  
 
 **Story**  
-\> [Prologue](https://github.com/ubco-video-game-development-club/rpg/wiki/Prologue) 
+\> [Prologue](https://github.com/ubco-video-game-development-club/rpg/wiki/Prologue)  
