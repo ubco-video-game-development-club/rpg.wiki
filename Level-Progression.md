@@ -19,6 +19,8 @@ Level | Rewards | Level | Rewards | Level | Rewards
 13 | QFT | 28 | QFT |
 14 | QFT | 29 | QFT |
 
+*QFT = Quackers, Flappers, Tappers (see below)*
+
 ## Experience
 Players gain experience as they progress through the game world. This could be in any of the following ways and more:
 * Killing enemies
