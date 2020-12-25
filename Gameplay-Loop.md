@@ -1,13 +1,13 @@
 # Primary Targets
 * **Exploration:**
-- * Environmental Storytelling
-- * Finding Quests and Objectives 
-- * Exploring the World (eg. Easter Eggs, Explorer Points, etc.)
+  * Environmental Storytelling
+  * Finding Quests and Objectives 
+  * Exploring the World (eg. Easter Eggs, Explorer Points, etc.)
 
 * **Progression:**
-- * [Class/Levelling System](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)
-- * [Item System](https://github.com/ubco-video-game-development-club/rpg/wiki/Items)
-- * [Alignment System](https://github.com/ubco-video-game-development-club/rpg/wiki/Alignment)
+  * [Class/Levelling System](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)
+  * [Item System](https://github.com/ubco-video-game-development-club/rpg/wiki/Items)
+  * [Alignment System](https://github.com/ubco-video-game-development-club/rpg/wiki/Alignment)
 
 ## Exploration
 1. Find a Quest
