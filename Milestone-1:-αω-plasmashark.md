@@ -23,3 +23,4 @@ The following content will be required to demonstrate the functionality of the a
  - Two classes with levelups
  - One quest with dialogue, item interaction and reward options
  - Several weapons that can be dropped from enemies
+ - A couple enemy types
