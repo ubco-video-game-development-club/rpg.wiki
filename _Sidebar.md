@@ -1,6 +1,6 @@
 ## About
 \> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)  
-\> [Milestone 1: αω plasmashark](https://github.com/ubco-video-game-development-club/rpg/wiki/Milestone-1)
+\> [Milestone 1: αω plasmashark](https://github.com/ubco-video-game-development-club/rpg/wiki/Milestone-1:-%CE%B1%CF%89-plasmashark)
 
 ## Game Systems
 **Character**  
