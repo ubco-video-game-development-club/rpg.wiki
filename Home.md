@@ -1,1 +1,1 @@
-Welcome to the rpg wiki! Check out the pages on the right.
+Welcome to the rpg wiki! Here you'll find details on systems design, content design and more. Check the tabs on the right for all the details!
