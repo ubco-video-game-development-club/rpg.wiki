@@ -2,6 +2,10 @@
 \> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)  
 \> [Milestone 1: αω plasmashark](https://github.com/ubco-video-game-development-club/rpg/wiki/Milestone-1:-αω-plasmashark)
 
+## Programming
+**Setup**  
+\> [Merge Conflicts](https://github.com/ubco-video-game-development-club/rpg/wiki/Merge-Conflicts)  
+
 ## Game Systems
 **Character**  
 \> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
