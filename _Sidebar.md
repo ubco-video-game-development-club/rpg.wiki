@@ -1,5 +1,6 @@
 ## About
 \> [Home](https://github.com/ubco-video-game-development-club/rpg/wiki)  
+\> [Our Team](https://github.com/ubco-video-game-development-club/rpg/wiki/Our-Team)  
 \> [Milestone 1: αω plasmashark](https://github.com/ubco-video-game-development-club/rpg/wiki/Milestone-1:-αω-plasmashark)
 
 ## Programming
