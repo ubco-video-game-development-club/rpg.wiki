@@ -14,9 +14,12 @@ This represents the current structure and roles of the RPG project team. Please 
 ## Programmers
 **Kurtis Knodel** ([TheArchitect4855](https://github.com/TheArchitect4855)) \~ *Engine Programmer*  
 **Stoove** \~ *Gameplay Programmer, Composer, Sound Designer*  
+**Logan Parker** ([LoganParker](https://github.com/LoganParker)) \~ *Gameplay Programmer*  
 
 ## Designers
 **Tumbles** \~ *Systems and Level Designer*  
 **Josh:** \~ *Level and Quest Designer*  
 
 ## Musicians
+**Daniel** \~ *Composer, Sound Designer*  
+**Joel** \~ *Composer, Sound Designer*  
