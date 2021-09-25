@@ -6,6 +6,7 @@
 ## Programming
 **Setup**  
 \> [Merge Conflicts](https://github.com/ubco-video-game-development-club/rpg/wiki/Merge-Conflicts)  
+\> [Using GitHub](https://github.com/ubco-video-game-development-club/rpg/wiki/Using-GitHub)  
 
 ## Game Systems
 **Character**  
