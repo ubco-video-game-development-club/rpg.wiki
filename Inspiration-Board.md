@@ -1,0 +1,1 @@
+Below are some track concepts to use as inspiration for the direction of music and sounds in the RPG. The RPG is set in a medieval-fantasy time period in terms of technology, so music may align with that as well, however chill synthy vibes also fit quite nicely into the mix.
