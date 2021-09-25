@@ -26,5 +26,8 @@
 \> [Thematic Decisions](https://github.com/ubco-video-game-development-club/rpg/wiki/Thematic-Decisions)  
 \> [UI](https://github.com/ubco-video-game-development-club/rpg/wiki/UI)  
 
+**Music + Sound**  
+\> [Inspiration Board](https://github.com/ubco-video-game-development-club/rpg/wiki/Inspiration-Board)  
+
 **Story**  
 \> [Prologue](https://github.com/ubco-video-game-development-club/rpg/wiki/Prologue)  
