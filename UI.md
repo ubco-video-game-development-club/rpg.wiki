@@ -32,4 +32,4 @@ Each entry has a description, links to the other sections and a notes section fo
 Ideas:  
 * Tool tips: highlighted text with "recursive" popups explaining combat effects/menu options embedded in the text (like Slay the Spire)
 * Dynamic text? (moving letters for emphasis)
-* In-game time system (*slightly* faster than in-game time to mess with players)
+* In-game time system (*slightly* faster than real-life time to mess with players)
