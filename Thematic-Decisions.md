@@ -1,5 +1,11 @@
 # The Vibes for our Game are based on this _Vibe Board_
-![](https://github.com/ubco-video-game-development-club/rpg/blob/master/Documentation/Design/VibeBoard.png)
+[[https://github.com/ubco-video-game-development-club/rpg/blob/dev/Documentation/Design/VibeBoard.png|width=400px]]
+[[https://github.com/ubco-video-game-development-club/rpg/blob/dev/Documentation/Design/VibeBoard1.jpg|width=400px]]
+[[https://github.com/ubco-video-game-development-club/rpg/blob/dev/Documentation/Design/VibeBoard2.jpg|width=400px]]
+[[https://github.com/ubco-video-game-development-club/rpg/blob/dev/Documentation/Design/VibeBoard3.jpg|width=400px]]
+[[https://github.com/ubco-video-game-development-club/rpg/blob/dev/Documentation/Design/VibeBoard4.jpg|width=400px]]
+[[https://github.com/ubco-video-game-development-club/rpg/blob/dev/Documentation/Design/VibeBoard5.jpg|width=400px]]
+[[https://github.com/ubco-video-game-development-club/rpg/blob/dev/Documentation/Design/VibeBoard6.jpg|width=400px]]
 # Duck Heavy Content
 Humans will also be there. But I mean who cares about them, humans have been done to death. 
 > We're here to stop the beating of that dead horse.
