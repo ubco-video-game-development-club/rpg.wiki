@@ -26,7 +26,7 @@ We can interact with Git using a variety of tools. In this project, we use GitHu
 
 **GitHub Desktop** on the other hand is a desktop app which will be your primary interface with Git. This lets you see all the changes you currently have in progress, and is where you will use commands such as Cloning, Committing, Pushing and Pulling. *Advanced users may also prefer to type the commands directly into a terminal window!*
 
-## Example
+### Example: Adding some sprites to a project repo
 Let's say I'm working on the RPG and I want to add some new sprites to the assets folder. This is my first time ever working on the project.
 
 Since the RPG is an existing project, I must first clone the repository to my computer. That local copy is now just like any other folder on my computer.
@@ -36,3 +36,8 @@ To add my sprites, I simply paste them into the Assets folder of my local repo. 
 Since I have no other changes to do, I decide to push my commit to the remote. I press Push changes in GitHub Desktop, and after a few seconds, observe on the GitHub website that my sprites have been added to the remote repository, along with my commit showing as the most recent change!
 
 Later, I come back to add more sprites, and find that my teammates have pushed some new code to the remote. GitHub Desktop shows me that I'm behind the most recent version on the remote by 2 commits, so I press Pull and observe the commits are added to my local computer's history.
+
+## Using Branches
+Now that you've seen the fundamentals of Git and an example of how that might work in practice, there's one more critical area to understand: branches. Branches are the answer to a 3rd, very common problem that Git aims to solve: "What if we are developing multiple features at once?"
+
+A branch is essentially a separate version of the project that can be developed in parallel with the main project version. (TODO: based on current version, merges, checkout branches, branches local vs. remote)
