@@ -40,6 +40,14 @@ Later, I come back to add more sprites, and find that my teammates have pushed s
 ## Using Branches
 Now that you've seen the fundamentals of Git and an example of how that might work in practice, there's one more critical area to understand: branches. Branches are the answer to a 3rd, very common problem that Git aims to solve: "What if we are developing multiple features at once?"
 
-A branch is essentially a separate version of the project that can be developed in parallel with the main project version. Every repo has a "main" branch which you can think of like the "most recent stable version" (in the RPG project, this is the `dev` branch). When we make a new branch, it starts as the most recent version of the branch that you branched off of; in other words, if you "branch off of `dev`" it means you're making a new version of the project starting from what's currently in the `dev` branch.
+A branch is essentially a separate version of the project that can be developed in parallel with the main project version. Every repo has a "main" branch which you can think of like the "most recent stable version" (in the RPG project, this is the `dev` branch). Everything we've talked about so far has actually been with regards to this "main" branch - but in fact committing, pushing, pulling, etc., all work the same for every branch.
 
-(TODO: based on current version, merges, checkout branches, branches local vs. remote)
+When you make a new branch, it starts as the most recent version of the branch that you branched off of; in other words, if you "branch off of `dev`" it means you're making a new version of the project starting from what's currently in the `dev` branch. In the RPG, we use branches to represent specific features, and we often have several of these in progress at a time (i.e. adding a new NPC, updating the dialogue system, or moving something in a level).
+
+Let's dive into branches and define more specifically the different aspects of branching:
+ - **Branch:** A separate version of the project that allows for developing features independently from the rest of the project.
+ - **Remote Branch:** Much like commits, branches exist on both the local repo and remote. Anyone can pull the most recent version of a remote branch to their local machine in order to start making changes to it.
+ - **Local Branch:** A local branch is the local copy of a remote branch. You can commit, push and pull to this branch you usually would, in order to update its remote version.
+ - **Publish:** When you make a new local branch, it won't yet exist on the remote. Publishing tells the remote repo to create a new remote branch with all the current contents of your local branch!
+ - **Checkout:** This is what we call moving between branches. When you checkout a branch, your local project files will update to that branch's current version, and new commits will go into that branch's version history. You always have one local branch checked out at a time.
+ - **Merge:** Merging is what happens when you want a branch's changes to be integrated into another branch. In other words, when you're done with a feature, you would merge your branch back into the "main" branch; or vice versa, if you wanted to update your branch with the most recent changes in "main".
