@@ -50,4 +50,18 @@ Let's dive into branches and define more specifically the different aspects of b
  - **Local Branch:** A local branch is the local copy of a remote branch. You can commit, push and pull to this branch you usually would, in order to update its remote version.
  - **Publish:** When you make a new local branch, it won't yet exist on the remote. Publishing tells the remote repo to create a new remote branch with all the current contents of your local branch!
  - **Checkout:** This is what we call moving between branches. When you checkout a branch, your local project files will update to that branch's current version, and new commits will go into that branch's version history. You always have one local branch checked out at a time.
- - **Merge:** Merging is what happens when you want a branch's changes to be integrated into another branch. In other words, when you're done with a feature, you would merge your branch back into the "main" branch; or vice versa, if you wanted to update your branch with the most recent changes in "main".
+ - **Merge:** Merging is what happens when you want a branch's changes to be integrated into another branch. In other words, when you're done with a feature, you would merge your branch back into the "main" branch; or vice versa, if you wanted to update your branch with the most recent changes in "main". This copies all the commits you made since creating your branch into the target branch!
+ - **Pull Request (aka PR):** A pull request is like a fancy merge. It creates a new page on GitHub with a summary of all the changes in your branch, so that other team members in your project can review it before it gets merged. Once it's reviewed, anyone can merge the PR directly from GitHub.
+
+\* *Note: ALL feature branches in the RPG project must be submitted with a Pull Request, not merged directly!*
+
+### Example: Adding an Enemy script in a new branch
+This example will function exactly like the sprite example from before, except we'll make the changes in a new branch.
+
+Let's say I've already cloned the repo to my computer. I now create a new local branch called `enemy-script`, and publish it to the remote. Now, everyone can see that branch on the remote and even copy it to their local computer to work on it if they want.
+
+Next, I add my new script to the project files and commit my changes to the `enemy-script` branch. I then push my change to the remote `enemy-script` branch, and observe that everyone can now see my new commit in that branch.
+
+Finally, happy with my feature, I create a pull request from `enemy-script` into `dev`. Another of my teammates looks over my code on GitHub, and approves my PR. I then submit the PR and my changes are automatically merged into `dev`.
+
+Finished with the `enemy-script` branch, I delete it.
