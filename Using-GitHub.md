@@ -40,4 +40,6 @@ Later, I come back to add more sprites, and find that my teammates have pushed s
 ## Using Branches
 Now that you've seen the fundamentals of Git and an example of how that might work in practice, there's one more critical area to understand: branches. Branches are the answer to a 3rd, very common problem that Git aims to solve: "What if we are developing multiple features at once?"
 
-A branch is essentially a separate version of the project that can be developed in parallel with the main project version. (TODO: based on current version, merges, checkout branches, branches local vs. remote)
+A branch is essentially a separate version of the project that can be developed in parallel with the main project version. Every repo has a "main" branch which you can think of like the "most recent stable version" (in the RPG project, this is the `dev` branch). When we make a new branch, it starts as the most recent version of the branch that you branched off of; in other words, if you "branch off of `dev`" it means you're making a new version of the project starting from what's currently in the `dev` branch.
+
+(TODO: based on current version, merges, checkout branches, branches local vs. remote)
