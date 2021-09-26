@@ -3,7 +3,7 @@ By this point, you should have already setup your development environment as per
 ## What is Git?
 Put simply, Git is a **version control** software. Version control (a.k.a. source control) software has a couple primary goals:
 1. Provide a way to share and maintain constantly-changing files between different users  
-2. Provide a backup and history of all changes ever made to a project (set of files)  
+2. Provide a backup and history of all changes ever made to a project  
 
 \* *For the purposes of version control, and software development in general, the term "project" is always synonymous with "folder" - just like any other folder on your computer.*
 
