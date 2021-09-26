@@ -65,3 +65,6 @@ Next, I add my new script to the project files and commit my changes to the `ene
 Finally, happy with my feature, I create a pull request from `enemy-script` into `dev`. Another of my teammates looks over my code on GitHub, and approves my PR. I then submit the PR and my changes are automatically merged into `dev`.
 
 Finished with the `enemy-script` branch, I delete it.
+
+## Conclusion
+Now that you've gone through a summary of how GitHub works, don't forget to look through the README to see the specific contribution rules for this RPG project. Also, feel free to ask any questions about this on Discord!
