@@ -2,24 +2,24 @@ This represents the current structure and roles of the RPG project team. Please 
 
 ## Leads
 **Jaden Balogh** ([JadenBalogh](https://github.com/JadenBalogh)) \~ *Project Lead, Engine and Gameplay Programmer, Systems Designer*  
-**Adam Collins** ([wubbadukky](https://github.com/wubbadukky)) \~ *Story Director, Writer, Gameplay Programmer*  
+**Adam Collins** "Goose" ([wubbadukky](https://github.com/wubbadukky)) \~ *Story Director, Writer, Gameplay Programmer*  
 
 ## Artists
-**Megan Nguyen** ([lilmergo](https://github.com/lilmergo)) \~ *2D Artist*  
+**Megan Nguyen** "lilmergo" ([lilmergo](https://github.com/lilmergo)) \~ *2D Artist*  
 **Hannah Palomera** \~ *2D Artist*  
-**An Nguyen** ([AnchorAnchor](https://github.com/AnchorAnchor)) \~ *2D Artist*  
+**An Nguyen** "Disco" ([AnchorAnchor](https://github.com/AnchorAnchor)) \~ *2D Artist*  
 **Kaito** \~ *2D Artist, Writer*  
 **Jasmine Mishra** \~ *2D Artist*  
 
 ## Programmers
-**Kurtis Knodel** ([TheArchitect4855](https://github.com/TheArchitect4855)) \~ *Engine Programmer*  
-**Stoove** \~ *Gameplay Programmer, Composer, Sound Designer*  
-**Logan Parker** ([LoganParker](https://github.com/LoganParker)) \~ *Gameplay Programmer*  
+**Kurtis Knodel** "The Architect" ([TheArchitect4855](https://github.com/TheArchitect4855)) \~ *Engine Programmer*  
+**Steve** "Stoove" ([TheUQGuy](https://github.com/TheUQGuy)) \~ *Gameplay Programmer, Composer, Sound Designer*  
+**Logan Parker** "Soggy Hedgehoggy" ([LoganParker](https://github.com/LoganParker)) \~ *Gameplay Programmer*  
 
 ## Designers
-**Tumbles** \~ *Systems and Level Designer*  
-**Josh:** \~ *Level and Quest Designer*  
+**Brett** "Tumbles" \~ *Systems and Level Designer*  
+**Josh** ([mnkd246](https://github.com/mnkd246)) \~ *Level and Quest Designer*  
 
 ## Musicians
-**Daniel** \~ *Composer, Sound Designer*  
-**Joel** \~ *Composer, Sound Designer*  
+**Daniel** "DANYULLL" ([Danyulll](https://github.com/Danyulll)) \~ *Composer, Sound Designer*  
+**Joel** "JWardo" ([Jett144](https://github.com/Jett144)) \~ *Composer, Sound Designer*  
