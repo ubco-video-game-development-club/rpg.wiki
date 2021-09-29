@@ -8,6 +8,9 @@
 \> [Merge Conflicts](https://github.com/ubco-video-game-development-club/rpg/wiki/Merge-Conflicts)  
 \> [Using GitHub](https://github.com/ubco-video-game-development-club/rpg/wiki/Using-GitHub)  
 
+**Tools**  
+\> [Behaviour Trees](https://github.com/ubco-video-game-development-club/rpg/wiki/Behaviour-Trees)  
+
 ## Game Systems
 **Character**  
 \> [Level Progression](https://github.com/ubco-video-game-development-club/rpg/wiki/Level-Progression)  
