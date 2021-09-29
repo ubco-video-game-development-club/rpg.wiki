@@ -4,7 +4,7 @@ Behaviour trees are used to program AI in the game. Anything autonomous from NPC
 
 ## 1. Node Types
 
-There are three types of nodes in our behaviour tree model:
+Conceptually, there are three types of nodes in our behaviour tree model:
 
 1. Input Node
     - Input nodes take data from the world and store them in the behaviour tree. Example: Finding the player entity.
