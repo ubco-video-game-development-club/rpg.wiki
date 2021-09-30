@@ -3,10 +3,10 @@ This represents the current structure and roles of the RPG project team. Please 
 ## Leads
 **Jaden Balogh** ([JadenBalogh](https://github.com/JadenBalogh)) \~ *Project Lead, Engine and Gameplay Programmer, Systems Designer*  
 **Adam Collins** "Goose" ([wubbadukky](https://github.com/wubbadukky)) \~ *Story Director, Writer, Gameplay Programmer*  
+**Hannah Palomera** \~ *Art Director, 2D Artist*  
 
 ## Artists
 **Megan Nguyen** "lilmergo" ([lilmergo](https://github.com/lilmergo)) \~ *2D Artist*  
-**Hannah Palomera** \~ *2D Artist*  
 **An Nguyen** "Disco" ([AnchorAnchor](https://github.com/AnchorAnchor)) \~ *2D Artist*  
 **Kaito** \~ *2D Artist, Writer*  
 **Jasmine Mishra** \~ *2D Artist*  
