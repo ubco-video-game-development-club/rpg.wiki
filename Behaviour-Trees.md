@@ -27,3 +27,18 @@ Conceptually, there are three types of nodes in our behaviour tree model:
 | SequenceNode | Processing | Executes children until one doesn't succeed. |
 | SimpleMoveNode | Action | Moves the agent toward a stored position ignoring physics and without pathfinding. |
 | SuccessNode | Processing | Always succeeds. |
+
+## 3. Node Methods (`IBehaviourTreeNode`)
+
+Behaviour tree nodes must inherit the `IBehaviourTreeNode` interface, which comes with two methods:
+
+```csharp
+void Init(Behaviour behaviour)
+```
+The init method is used to create and initialize methods on this node.
+
+
+```csharp
+NodeStatus Tick(Tree<Behaviour>.Node self, BehaviourObject obj)
+```
+Tick is called once per frame when this node is running. This is where a node will process data and do what it needs to do during runtime.
