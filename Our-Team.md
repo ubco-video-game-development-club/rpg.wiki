@@ -17,8 +17,8 @@ This represents the current structure and roles of the RPG project team. Please 
 **Logan Parker** "Soggy Hedgehoggy" ([LoganParker](https://github.com/LoganParker)) \~ *Gameplay Programmer*  
 
 ## Designers
-**Brett** "Tumbles" \~ *Systems and Level Designer*  
-**Josh** ([mnkd246](https://github.com/mnkd246)) \~ *Level and Quest Designer*  
+**Brett** "Tumbles" \~ *Systems Designer, Level Designer*  
+**Josh** ([mnkd246](https://github.com/mnkd246)) \~ *Level Designer*  
 
 ## Musicians
 **Daniel** "DANYULLL" ([Danyulll](https://github.com/Danyulll)) \~ *Composer, Sound Designer*  
