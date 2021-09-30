@@ -8,7 +8,7 @@ This represents the current structure and roles of the RPG project team. Please 
 ## Artists
 **Megan Nguyen** "lilmergo" ([lilmergo](https://github.com/lilmergo)) \~ *2D Artist*  
 **An Nguyen** "Disco" ([AnchorAnchor](https://github.com/AnchorAnchor)) \~ *2D Artist*  
-**Kaito** \~ *2D Artist, Writer*  
+**Kaito** \~ *2D Artist, Level Designer, Writer*  
 **Jasmine Mishra** \~ *2D Artist*  
 
 ## Programmers
