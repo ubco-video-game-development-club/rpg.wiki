@@ -9,7 +9,7 @@ This represents the current structure and roles of the RPG project team. Please 
 **Megan Nguyen** "lilmergo" ([lilmergo](https://github.com/lilmergo)) \~ *2D Artist*  
 **An Nguyen** "Disco" ([AnchorAnchor](https://github.com/AnchorAnchor)) \~ *2D Artist*  
 **Kaito** \~ *2D Artist, Level Designer, Writer*  
-**Jasmine Mishra** \~ *2D Artist*  
+**Jasmine Mishra** "smoothjazz" \~ *2D Artist*  
 
 ## Programmers
 **Kurtis Knodel** "The Architect" ([TheArchitect4855](https://github.com/TheArchitect4855)) \~ *Engine Programmer*  
@@ -17,7 +17,7 @@ This represents the current structure and roles of the RPG project team. Please 
 **Logan Parker** "Soggy Hedgehoggy" ([LoganParker](https://github.com/LoganParker)) \~ *Gameplay Programmer*  
 
 ## Designers
-**Brett** "Tumbles" \~ *Systems Designer, Level Designer*  
+**Brett** "Tumbles" ([Tumbles](https://github.com/Tumbles)) \~ *Systems Designer, Level Designer*  
 **Josh** ([mnkd246](https://github.com/mnkd246)) \~ *Level Designer*  
 
 ## Musicians
