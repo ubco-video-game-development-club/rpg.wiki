@@ -1,4 +1,4 @@
-This represents the current structure and roles of the RPG project team. Please reach on [Discord](https://discord.gg/ydXaAjQ) if you're interested in joining!
+This represents the current structure and roles of the RPG project team. Please reach out on [Discord](https://discord.gg/ydXaAjQ) if you're interested in joining!
 
 ## Leads
 **Jaden Balogh** ([JadenBalogh](https://github.com/JadenBalogh)) \~ *Project Lead, Engine and Gameplay Programmer, Systems Designer*  
