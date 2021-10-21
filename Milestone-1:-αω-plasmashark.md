@@ -8,16 +8,16 @@ You can read the [story outline for the tutorial area](https://docs.google.com/d
 ## Proposed Timeline
 We want to have a demo-ready prototype completed by the end of the 2021W fall semester. Here's a rough outline of the proposed timeline, since Wednesday, Sept 15th, which was the first RPG meeting of the semester:
 
-**Oct 13th** [4 weeks] - 1st Part of Tutorial Zone  
+**Nov 3rd** [7 weeks] - 1st Part of Tutorial Zone  
 *Includes NPCs, quest setup, town area and player.*
 
-**Nov 3rd** [7 weeks] - 2nd Part of Tutorial Zone  
+**Nov 24th** [10 weeks] - 2nd Part of Tutorial Zone  
 *Includes combat zone and boss fight.*
 
-**Nov 24th** [10 weeks] - Polish + Extra Features  
+**Dec 3rd** [11 weeks] - Polish + Extra Features  
 *Polish on existing areas, game balance, looting/leveling, UI / HUD.*
 
-**Dec 1st** [11 weeks] - Demo  
+**Dec 10th** [12 weeks] - Demo  
 *Full polished demo from class selection all the way to final boss fight.*
 
 ## Systems
